@@ -1,0 +1,1 @@
+import * as fs from 'fs';process.stdout.write(fs.readFileSync(0,'utf8').replace(/[a-zA-Z]/g,c=>c===c.toUpperCase()?c.toLowerCase():c.toUpperCase()))
